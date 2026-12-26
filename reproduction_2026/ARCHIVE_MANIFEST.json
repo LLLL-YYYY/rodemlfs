@@ -1,0 +1,56 @@
+[
+  {
+    "file": "drm_initial.zip",
+    "entries": 18,
+    "bytes": 55046,
+    "sha256": "fc6a2f94c61b5c96672434e825df116343ed6d14c849cafba588a9ecc6cbae60"
+  },
+  {
+    "file": "drm_expanded.zip",
+    "entries": 41,
+    "bytes": 106370,
+    "sha256": "6413b75cd115ed8d1c0148df1a6a035e540c57831ab1b6e7c4a61c4ea8236cb3"
+  },
+  {
+    "file": "drm_yahoo.zip",
+    "entries": 87,
+    "bytes": 298184,
+    "sha256": "4ea1afc14464bfc2968ff818be9b3474c5d4b04467d44aa790ddc03fc387c9a7"
+  },
+  {
+    "file": "drm_nonyahoo.zip",
+    "entries": 49,
+    "bytes": 237225,
+    "sha256": "3a1dbe01fafcbcb088b44e19eb0871162bd463465e08fcffb7101e65a8ba3cbd"
+  },
+  {
+    "file": "drm_full.zip",
+    "entries": 602,
+    "bytes": 569024,
+    "sha256": "41fb158699abbfda8e85077f61aa834d2830618d56189ba9e6b4f48e62b43637"
+  },
+  {
+    "file": "drm_extended.zip",
+    "entries": 360,
+    "bytes": 516727,
+    "sha256": "e9897e8d52d155dc98c9d119a11d9c48b1e739898838fb68d063b20969f77159"
+  },
+  {
+    "file": "formal_code_and_protocols.zip",
+    "entries": 51,
+    "bytes": 89066,
+    "sha256": "8ae22023e08234c97f9584f0f525408a28bdabc6847aea65c0bc697639f65427"
+  },
+  {
+    "file": "formal_results.zip",
+    "entries": 112,
+    "bytes": 384172,
+    "sha256": "66aa1a58357dbaef74a2da0eaff68ca824e6ddc720018efaec7a7aafec6f610d"
+  },
+  {
+    "file": "independent_text.zip",
+    "entries": 139,
+    "bytes": 227114,
+    "sha256": "f4b31eb80b7c9e4fe1d7fafd142d2c24041a80c396312a5162c5cef8df6d67fe"
+  }
+]

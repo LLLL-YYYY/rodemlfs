@@ -1,0 +1,3 @@
+panel,metric,n_independent_units,units,exact_mean,rlb_mean,signed_gain,wins,ties,losses,bootstrap_low,bootstrap_high,p_two_sided_exact,min_attainable_p,holm2
+independent_sources,AP,9,bgc;ecthr_a;emit;goemotions;jigsaw;maltese;sensitive_ru;swedish_patent;unfair_tos,0.48666168135901533,0.49448733296386493,-0.007825651604849687,2,0,7,-0.013570083897688146,-0.002256018370923394,0.0390625,0.00390625,0.046875
+independent_sources,MaF1,9,bgc;ecthr_a;emit;goemotions;jigsaw;maltese;sensitive_ru;swedish_patent;unfair_tos,0.024521197583629445,0.029978479651100082,-0.005457282067470643,2,0,7,-0.010272212758276934,-0.001538378617766214,0.0234375,0.00390625,0.046875

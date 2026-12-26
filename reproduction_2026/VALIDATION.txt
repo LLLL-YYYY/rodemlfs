@@ -1,0 +1,9 @@
+Public release local check (2026-12-26, Python 3.12, single BLAS thread).
+- 60 direct spectral solves; max relative direct-solve difference 8.775526e-14; zero objective rise.
+- KL numerical oracle: 600 updates, maximum sufficient-decrease residual 2.842256e-14; no relative-error violation.
+- 60 exact Kronecker systems; 300 objective/row bound checks; 702 certified budgets.
+- Recomputed formal 13-source macro-F1 gains 0.032197/0.029791; Holm 0.0078125 each.
+- Recomputed full-scale comparison and direct geometry decrease 0.01454809 (8 sources, p=0.0390625).
+- Recomputed independent text plan: 98 successful records, two RLB failures. AP gain -0.00782565, macro-F1 -0.00545728, both Holm 0.046875 (favor RLB).
+- Independent frozen text protocol and code hashes pass, both synthetic integration checks pass.
+- All included Python source files parse, ZIP member-level checksums present. These are record-level rechecks and numerical oracles, not a new complete fitting run.

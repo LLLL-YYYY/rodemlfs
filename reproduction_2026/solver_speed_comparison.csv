@@ -1,0 +1,13 @@
+dataset,method,median_paired_speed
+cal500,Generic-Schur,1.3979345722547045
+emotions,Generic-Schur,2.013935450692069
+enron,Generic-Schur,2.1970320451200136
+flags,Generic-Schur,1.341958682409589
+health,Generic-Schur,2.5154077452861614
+langlog,Generic-Schur,2.3817447308114246
+cal500,Jacobi-PCG,9.486369272814034
+emotions,Jacobi-PCG,5.107064414509693
+enron,Jacobi-PCG,5.827560001513578
+flags,Jacobi-PCG,4.784150310197695
+health,Jacobi-PCG,5.852906849681748
+langlog,Jacobi-PCG,8.902587602351998
