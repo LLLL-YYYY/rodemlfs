@@ -1,0 +1,180 @@
+flags 0 Full ok
+flags 0 No graph ok
+flags 0 No decorrelation ok
+flags 0 No log-sparsity ok
+flags 0 Uniform labels ok
+flags 0 Quadratic limit ok
+flags 1 Full ok
+flags 1 No graph ok
+flags 1 No decorrelation ok
+flags 1 No log-sparsity ok
+flags 1 Uniform labels ok
+flags 1 Quadratic limit ok
+flags 2 Full ok
+flags 2 No graph ok
+flags 2 No decorrelation ok
+flags 2 No log-sparsity ok
+flags 2 Uniform labels ok
+flags 2 Quadratic limit ok
+flags 3 Full ok
+flags 3 No graph ok
+flags 3 No decorrelation ok
+flags 3 No log-sparsity ok
+flags 3 Uniform labels ok
+flags 3 Quadratic limit ok
+flags 4 Full ok
+flags 4 No graph ok
+flags 4 No decorrelation ok
+flags 4 No log-sparsity ok
+flags 4 Uniform labels ok
+flags 4 Quadratic limit ok
+emotions 0 Full ok
+emotions 0 No graph ok
+emotions 0 No decorrelation ok
+emotions 0 No log-sparsity ok
+emotions 0 Uniform labels ok
+emotions 0 Quadratic limit ok
+emotions 1 Full ok
+emotions 1 No graph ok
+emotions 1 No decorrelation ok
+emotions 1 No log-sparsity ok
+emotions 1 Uniform labels ok
+emotions 1 Quadratic limit ok
+emotions 2 Full ok
+emotions 2 No graph ok
+emotions 2 No decorrelation ok
+emotions 2 No log-sparsity ok
+emotions 2 Uniform labels ok
+emotions 2 Quadratic limit ok
+emotions 3 Full ok
+emotions 3 No graph ok
+emotions 3 No decorrelation ok
+emotions 3 No log-sparsity ok
+emotions 3 Uniform labels ok
+emotions 3 Quadratic limit ok
+emotions 4 Full ok
+emotions 4 No graph ok
+emotions 4 No decorrelation ok
+emotions 4 No log-sparsity ok
+emotions 4 Uniform labels ok
+emotions 4 Quadratic limit ok
+chd-49 0 Full ok
+chd-49 0 No graph ok
+chd-49 0 No decorrelation ok
+chd-49 0 No log-sparsity ok
+chd-49 0 Uniform labels ok
+chd-49 0 Quadratic limit ok
+chd-49 1 Full ok
+chd-49 1 No graph ok
+chd-49 1 No decorrelation ok
+chd-49 1 No log-sparsity ok
+chd-49 1 Uniform labels ok
+chd-49 1 Quadratic limit ok
+chd-49 2 Full ok
+chd-49 2 No graph ok
+chd-49 2 No decorrelation ok
+chd-49 2 No log-sparsity ok
+chd-49 2 Uniform labels ok
+chd-49 2 Quadratic limit ok
+chd-49 3 Full ok
+chd-49 3 No graph ok
+chd-49 3 No decorrelation ok
+chd-49 3 No log-sparsity ok
+chd-49 3 Uniform labels ok
+chd-49 3 Quadratic limit ok
+chd-49 4 Full ok
+chd-49 4 No graph ok
+chd-49 4 No decorrelation ok
+chd-49 4 No log-sparsity ok
+chd-49 4 Uniform labels ok
+chd-49 4 Quadratic limit ok
+birds 0 Full ok
+birds 0 No graph ok
+birds 0 No decorrelation ok
+birds 0 No log-sparsity ok
+birds 0 Uniform labels ok
+birds 0 Quadratic limit ok
+birds 1 Full ok
+birds 1 No graph ok
+birds 1 No decorrelation ok
+birds 1 No log-sparsity ok
+birds 1 Uniform labels ok
+birds 1 Quadratic limit ok
+birds 2 Full ok
+birds 2 No graph ok
+birds 2 No decorrelation ok
+birds 2 No log-sparsity ok
+birds 2 Uniform labels ok
+birds 2 Quadratic limit ok
+birds 3 Full ok
+birds 3 No graph ok
+birds 3 No decorrelation ok
+birds 3 No log-sparsity ok
+birds 3 Uniform labels ok
+birds 3 Quadratic limit ok
+birds 4 Full ok
+birds 4 No graph ok
+birds 4 No decorrelation ok
+birds 4 No log-sparsity ok
+birds 4 Uniform labels ok
+birds 4 Quadratic limit ok
+scene 0 Full ok
+scene 0 No graph ok
+scene 0 No decorrelation ok
+scene 0 No log-sparsity ok
+scene 0 Uniform labels ok
+scene 0 Quadratic limit ok
+scene 1 Full ok
+scene 1 No graph ok
+scene 1 No decorrelation ok
+scene 1 No log-sparsity ok
+scene 1 Uniform labels ok
+scene 1 Quadratic limit ok
+scene 2 Full ok
+scene 2 No graph ok
+scene 2 No decorrelation ok
+scene 2 No log-sparsity ok
+scene 2 Uniform labels ok
+scene 2 Quadratic limit ok
+scene 3 Full ok
+scene 3 No graph ok
+scene 3 No decorrelation ok
+scene 3 No log-sparsity ok
+scene 3 Uniform labels ok
+scene 3 Quadratic limit ok
+scene 4 Full ok
+scene 4 No graph ok
+scene 4 No decorrelation ok
+scene 4 No log-sparsity ok
+scene 4 Uniform labels ok
+scene 4 Quadratic limit ok
+yeast 0 Full ok
+yeast 0 No graph ok
+yeast 0 No decorrelation ok
+yeast 0 No log-sparsity ok
+yeast 0 Uniform labels ok
+yeast 0 Quadratic limit ok
+yeast 1 Full ok
+yeast 1 No graph ok
+yeast 1 No decorrelation ok
+yeast 1 No log-sparsity ok
+yeast 1 Uniform labels ok
+yeast 1 Quadratic limit ok
+yeast 2 Full ok
+yeast 2 No graph ok
+yeast 2 No decorrelation ok
+yeast 2 No log-sparsity ok
+yeast 2 Uniform labels ok
+yeast 2 Quadratic limit ok
+yeast 3 Full ok
+yeast 3 No graph ok
+yeast 3 No decorrelation ok
+yeast 3 No log-sparsity ok
+yeast 3 Uniform labels ok
+yeast 3 Quadratic limit ok
+yeast 4 Full ok
+yeast 4 No graph ok
+yeast 4 No decorrelation ok
+yeast 4 No log-sparsity ok
+yeast 4 Uniform labels ok
+yeast 4 Quadratic limit ok

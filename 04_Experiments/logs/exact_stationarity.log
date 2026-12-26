@@ -1,0 +1,4 @@
+flags 35 {'w_gradient': 21.33551662105856, 's_projected_gradient': 0.5637142710239975} {'w_gradient': 0.00394077486609667, 's_projected_gradient': 2.7755575615628914e-17}
+emotions 35 {'w_gradient': 130.0599941440866, 's_projected_gradient': 1.100961499016687} {'w_gradient': 0.00012884530049576468, 's_projected_gradient': 1.9229626863835638e-16}
+yeast 35 {'w_gradient': 449.47177260119713, 's_projected_gradient': 2.3632732441267095} {'w_gradient': 0.2493426753456738, 's_projected_gradient': 2.9893669801409083e-16}
+birds 35 {'w_gradient': 93.02799451210724, 's_projected_gradient': 1.4948182701788058} {'w_gradient': 0.4491886051920937, 's_projected_gradient': 1.4686870114880517e-16}

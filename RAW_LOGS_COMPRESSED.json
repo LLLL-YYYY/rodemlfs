@@ -1,0 +1,12 @@
+{
+  "04_Experiments/raw_results/confirmatory_cv5.jsonl": {
+    "sha256": "baab1bddc7fab4bcc4e6ad7e9d225f59040c72959651d2f9ecc222b95d5451f9",
+    "compressed": "04_Experiments/raw_results/confirmatory_cv5.jsonl.gz",
+    "compressed_sha256": "b849c0c83bafd15fbf9f2df7cc26ba3800d1c91bbc0dbe24e00795bcb16915b4"
+  },
+  "04_Experiments/raw_results/confirmatory_cv5_metrics.csv": {
+    "sha256": "a6a55aac93ffa2277d81ab87a49a9e74a03e05443097bc943fd4812886cb1a30",
+    "compressed": "04_Experiments/raw_results/confirmatory_cv5_metrics.csv.gz",
+    "compressed_sha256": "2b4e4522427643184f7ac592104492c423b71376d8db43c60bf717ed9dd4553e"
+  }
+}
